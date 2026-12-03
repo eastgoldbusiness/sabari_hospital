@@ -7,6 +7,7 @@ import { HumanCare } from '../sections/HumanCare';
 import { FacilitiesSection } from '../sections/FacilitiesSection';
 import { HeartOfSabariSection } from '../sections/HeartOfSabariSection';
 import { DoctorsSection } from '../sections/DoctorsSection';
+import { GoogleReviewsSection } from '../sections/GoogleReviewsSection';
 import { PatientExperience } from '../sections/PatientExperience';
 import { Footer } from '../sections/Footer';
 import { SEO } from '../components/layout/SEO';
@@ -27,6 +28,7 @@ export function Home() {
       <FacilitiesSection />
       <HeartOfSabariSection />
       <DoctorsSection />
+      <GoogleReviewsSection />
       <PatientExperience />
       <Footer />
     </div>
